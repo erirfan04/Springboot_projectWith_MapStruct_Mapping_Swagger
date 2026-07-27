@@ -1,0 +1,18 @@
+package com.example.EmployeeManagment.dto;
+
+import lombok.Data;
+
+@Data
+public class AddressResponse {
+
+    private Long id;
+
+    private String city;
+
+    private String state;
+
+    private String country;
+
+    private String pinCode;
+
+}
